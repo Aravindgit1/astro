@@ -1,0 +1,24 @@
+{
+  "id": "delhi-2024-02-29",
+  "source": "Drik Panchang day page, read 2026-12-18; leap day",
+  "place": { "name": "Delhi", "latitude": 28.65194, "longitude": 77.23139, "timezone": "Asia/Kolkata", "elevation": 227 },
+  "date": "2024-02-29",
+  "expected": {
+    "sunrise": "06:47",
+    "sunset": "18:20",
+    "moonrise": "22:41",
+    "moonset": "09:05",
+    "tithi": [{ "key": "Panchami", "end": "2024-03-01T06:21" }],
+    "nakshatra": [{ "key": "Chitra", "end": "2024-02-29T10:22" }],
+    "yoga": [{ "key": "Vriddhi", "end": "2024-02-29T17:56" }],
+    "karana": [{ "key": "Kaulava", "end": "2024-02-29T17:23" }, { "key": "Taitila", "end": "2024-03-01T06:21" }],
+    "rahuKaal": ["14:00", "15:27"],
+    "gulika": ["09:40", "11:07"],
+    "yamaganda": ["06:47", "08:14"],
+    "abhijit": ["12:11", "12:57"],
+    "brahma": ["05:07", "05:57"],
+    "durmuhurtam": [["10:38", "11:24"], ["15:16", "16:02"]],
+    "amritKaal": [["2024-03-01T03:07", "2024-03-01T04:53"]],
+    "varjyam": [["16:32", "18:18"]]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mumbai-2026-07-10",
+  "source": "Drik Panchang day page, read 2026-12-18",
+  "place": { "name": "Mumbai", "latitude": 19.07278, "longitude": 72.8825, "timezone": "Asia/Kolkata", "elevation": 8 },
+  "date": "2026-07-10",
+  "expected": {
+    "sunrise": "06:07",
+    "sunset": "19:20",
+    "moonrise": "2026-07-11T02:33",
+    "moonset": "15:07",
+    "tithi": [{ "key": "Dashami", "end": "2026-07-10T08:16" }, { "key": "Ekadashi", "end": "2026-07-11T05:22" }],
+    "nakshatra": [{ "key": "Bharani", "end": "2026-07-10T13:15" }],
+    "yoga": [{ "key": "Dhriti", "end": "2026-07-10T07:15" }, { "key": "Shula", "end": "2026-07-11T03:51" }],
+    "karana": [{ "key": "Vishti", "end": "2026-07-10T08:16" }, { "key": "Bava", "end": "2026-07-10T18:53" }, { "key": "Balava", "end": "2026-07-11T05:22" }],
+    "rahuKaal": ["11:05", "12:44"],
+    "gulika": ["07:47", "09:26"],
+    "yamaganda": ["16:02", "17:41"],
+    "abhijit": ["12:17", "13:10"],
+    "brahma": ["04:41", "05:24"],
+    "durmuhurtam": [["08:46", "09:39"]],
+    "amritKaal": [["08:47", "10:16"]],
+    "varjyam": [["2026-07-11T00:09", "2026-07-11T01:36"]]
+  }
+}

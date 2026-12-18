@@ -1,0 +1,24 @@
+{
+  "id": "london-2026-03-29",
+  "source": "Drik Panchang day page, read 2026-12-18; UK clocks go forward this day",
+  "place": { "name": "London", "latitude": 51.50833, "longitude": -0.12556, "timezone": "Europe/London", "elevation": 25 },
+  "date": "2026-03-29",
+  "expected": {
+    "sunrise": "06:43",
+    "sunset": "19:29",
+    "moonrise": "15:28",
+    "moonset": "2026-03-30T05:43",
+    "tithi": [{ "key": "Dwadashi", "end": "2026-03-30T02:39" }],
+    "nakshatra": [{ "key": "Ashlesha", "end": "2026-03-29T10:08" }],
+    "yoga": [{ "key": "Dhriti", "end": "2026-03-29T13:50" }],
+    "karana": [{ "key": "Bava", "end": "2026-03-29T14:55" }, { "key": "Balava", "end": "2026-03-30T02:39" }],
+    "rahuKaal": ["17:53", "19:29"],
+    "gulika": ["16:17", "17:53"],
+    "yamaganda": ["13:06", "14:41"],
+    "abhijit": ["12:40", "13:31"],
+    "brahma": ["05:13", "05:58"],
+    "durmuhurtam": [["17:47", "18:38"]],
+    "amritKaal": [["08:32", "10:08"]],
+    "varjyam": [["22:13", "23:49"]]
+  }
+}

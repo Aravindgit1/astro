@@ -1,0 +1,13 @@
+{
+  "name": "astro",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "build:web": "pnpm --filter @astro/web build",
+    "dev:web": "pnpm --filter @astro/web dev",
+    "bundle:android": "pnpm --filter @astro/mobile bundle",
+    "cities": "node packages/data/scripts/build-cities.mjs"
+  }
+}

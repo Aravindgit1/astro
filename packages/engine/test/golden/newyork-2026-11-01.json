@@ -1,0 +1,24 @@
+{
+  "id": "newyork-2026-11-01",
+  "source": "Drik Panchang day page, read 2026-12-18; US clocks go back this day",
+  "place": { "name": "New York City", "latitude": 40.71417, "longitude": -74.00583, "timezone": "America/New_York", "elevation": 57 },
+  "date": "2026-11-01",
+  "expected": {
+    "sunrise": "06:26",
+    "sunset": "16:52",
+    "moonrise": "23:19",
+    "moonset": "13:02",
+    "tithi": [{ "key": "Ashtami", "end": "2026-11-02T02:40" }],
+    "nakshatra": [{ "key": "Pushya", "end": "2026-11-01T18:00" }],
+    "yoga": [{ "key": "Shubha", "end": "2026-11-02T01:37" }],
+    "karana": [{ "key": "Balava", "end": "2026-11-01T15:27" }, { "key": "Kaulava", "end": "2026-11-02T02:40" }],
+    "rahuKaal": ["15:34", "16:52"],
+    "gulika": ["14:16", "15:34"],
+    "yamaganda": ["11:39", "12:58"],
+    "abhijit": ["11:18", "12:00"],
+    "brahma": ["04:38", "05:32"],
+    "durmuhurtam": [["15:29", "16:10"]],
+    "amritKaal": [["11:55", "13:26"]],
+    "varjyam": [["2026-11-02T06:25", "2026-11-02T07:58"]]
+  }
+}

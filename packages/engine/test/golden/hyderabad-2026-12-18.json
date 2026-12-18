@@ -1,0 +1,23 @@
+{
+  "id": "hyderabad-2026-12-18",
+  "source": "Drik Panchang day page, read 2026-12-18",
+  "place": { "name": "Hyderabad", "latitude": 17.38389, "longitude": 78.45611, "timezone": "Asia/Kolkata" },
+  "date": "2026-12-18",
+  "expected": {
+    "sunrise": "06:40",
+    "sunset": "17:46",
+    "moonrise": "12:51",
+    "moonset": "2026-12-19T01:28",
+    "tithi": [{ "key": "Navami", "end": "2026-12-18T23:14" }],
+    "nakshatra": [{ "key": "Uttara Bhadrapada", "end": "2026-12-18T16:10" }],
+    "yoga": [{ "key": "Vyatipata", "end": "2026-12-18T12:19" }],
+    "karana": [{ "key": "Balava", "end": "2026-12-18T11:26" }, { "key": "Kaulava", "end": "2026-12-18T23:14" }],
+    "rahuKaal": ["10:50", "12:13"],
+    "gulika": ["08:03", "09:26"],
+    "yamaganda": ["14:59", "16:22"],
+    "abhijit": ["11:51", "12:35"],
+    "brahma": ["04:57", "05:48"],
+    "amritKaal": [["11:14", "12:52"]],
+    "varjyam": [["2026-12-19T04:04", "2026-12-19T05:39"]]
+  }
+}
