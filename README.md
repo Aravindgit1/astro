@@ -69,5 +69,19 @@ and `countryInfo.txt` from https://download.geonames.org/export/dump/, then
 - The website's Next 16 export writes segment-prefetch files as `__next.<seg>/__PAGE__.txt` while
   the router requests `__next.<seg>.__PAGE__.txt`; `apps/web/scripts/flatten-segments.mjs` runs after
   `next build` and copies them so prefetching works on plain static hosts.
+- **Building the Android APK on Windows** (no cloud account needed):
+  1. Android SDK with `ndk;27.1.12297006` and `cmake;3.31.6` (install with `sdkmanager`; Gradle's
+     own NDK download is unreliable).
+  2. `cd apps/mobile && npx expo prebuild --platform android --clean --no-install`
+  3. Create `apps/mobile/android/local.properties` (prebuild deletes it) with `sdk.dir=…` and
+     `cmake.dir=…\\cmake\\3.31.6`. CMake 3.22's bundled ninja 1.10 cannot open paths over 260
+     characters and fails with "build.ninja still dirty after 100 tries"; ninja 1.12 can.
+  4. `cd android && gradlew assembleRelease -PreactNativeArchitectures=armeabi-v7a,arm64-v8a`
+     → `app/build/outputs/apk/release/app-release.apk`.
+
+  `.npmrc` sets `virtual-store-dir-max-length=40` so pnpm's package folders stay short enough for
+  the native build. Release builds are signed with the upload key named by the `ASTRO_UPLOAD_*`
+  values in the user-level `~/.gradle/gradle.properties` (see `apps/mobile/plugins/withReleaseSigning.js`);
+  keep a backup of that key file and its password, or future updates cannot install over the app.
 - The Android app requests only coarse location (to pick the nearest city) and keeps settings in
   AsyncStorage on the device.
