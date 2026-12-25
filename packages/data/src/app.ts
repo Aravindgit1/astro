@@ -7,7 +7,7 @@ export const APP = {
   developer: 'Dhruv Panchang team',
   website: 'https://dhruvpanchang.pages.dev',
   /** Shown on the website; the Android app reads its own version from app.json. */
-  version: '0.1.0',
+  version: '0.1.1',
 } as const;
 
 // Kept in two parts and joined only when used, so the address never appears
