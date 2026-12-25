@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "Surya Panchang",
-    "slug": "surya-panchang",
-    "scheme": "suryapanchang",
+    "name": "Dhruv Panchang",
+    "slug": "dhruv-panchang",
+    "scheme": "dhruvpanchang",
     "version": "0.1.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "backgroundColor": "#fbf7f0",
     "android": {
-      "package": "app.suryapanchang",
+      "package": "app.dhruvpanchang",
       "versionCode": 1,
       "permissions": [
         "ACCESS_COARSE_LOCATION"

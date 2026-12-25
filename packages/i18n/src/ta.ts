@@ -2,7 +2,7 @@ import type { Translation } from './en';
 
 export const ta: Translation = {
   ui: {
-    appName: 'சூரிய பஞ்சாங்கம்',
+    appName: 'துருவ பஞ்சாங்கம்',
     tagline: 'பஞ்சாங்கம், கௌரி/சோகடியா & ஜாதகம் — உங்கள் சாதனத்திலேயே கணக்கீடு',
     navPanchang: 'பஞ்சாங்கம்',
     navChoghadiya: 'சோகடியா',

@@ -2,7 +2,7 @@ import type { Translation } from './en';
 
 export const ml: Translation = {
   ui: {
-    appName: 'സൂര്യ പഞ്ചാംഗം',
+    appName: 'ധ്രുവ പഞ്ചാംഗം',
     tagline: 'പഞ്ചാംഗം, ചോഘഡിയ & ജാതകം — നിങ്ങളുടെ ഉപകരണത്തിൽ തന്നെ കണക്കുകൂട്ടൽ',
     navPanchang: 'പഞ്ചാംഗം',
     navChoghadiya: 'ചോഘഡിയ',
