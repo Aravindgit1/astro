@@ -1,10 +1,11 @@
 'use client';
+import { ContactCard } from '@/components/Contact';
 import { useSettings } from '@/lib/settings';
 
 const CREDITS = [
   { name: 'Astronomy Engine v2.1.19', author: 'Don Cross', licence: 'MIT', url: 'https://github.com/cosinekitty/astronomy' },
   { name: 'GeoNames city data', author: 'GeoNames.org', licence: 'CC BY 4.0', url: 'https://www.geonames.org/' },
-  { name: 'Noto Sans, Noto Sans Devanagari, Noto Sans Telugu', author: 'Google', licence: 'SIL OFL 1.1', url: 'https://fonts.google.com/noto' },
+  { name: 'Noto Sans, Noto Sans Devanagari, Telugu, Tamil and Malayalam', author: 'Google', licence: 'SIL OFL 1.1', url: 'https://fonts.google.com/noto' },
 ];
 
 export default function AboutPage() {
@@ -14,6 +15,7 @@ export default function AboutPage() {
       <h1>{tr.t('about')}</h1>
       <p>{tr.t('aboutText')}</p>
       <p>{tr.t('privacy')}</p>
+      <ContactCard />
       <h2 id="attributions">{tr.t('attributions')}</h2>
       <div className="table-wrap card">
         <table>

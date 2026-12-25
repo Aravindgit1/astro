@@ -32,4 +32,12 @@ export const PAGES = {
     title: 'About — How Dhruv Panchang Calculates',
     description: 'How the Panchang, Choghadiya and Kundli are calculated (Lahiri ayanamsa, Drik method) and checked against reference panchangs.',
   },
+  '/privacy/': {
+    title: 'Privacy policy',
+    description: 'Dhruv Panchang collects no personal data: every calculation runs on your device, with no accounts, ads or tracking.',
+  },
+  '/terms/': {
+    title: 'Terms & disclaimer',
+    description: 'Terms of use and disclaimer for Dhruv Panchang: free calculated timings, not professional advice.',
+  },
 } as const;

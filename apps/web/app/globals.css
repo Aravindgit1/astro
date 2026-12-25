@@ -183,3 +183,6 @@ details summary { cursor: pointer; padding: 6px 0; }
 .kv dd.syllable { font-size: 1.8rem; font-weight: 700; color: var(--accent); line-height: 1.2; }
 .names ul { margin: 6px 0 0; padding-left: 18px; }
 .names li { margin: 2px 0; }
+
+.contact-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+#contact { margin: 1.25rem 0; }

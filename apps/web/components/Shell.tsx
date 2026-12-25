@@ -50,8 +50,10 @@ function Footer() {
     <footer className="site-footer wrap">
       <p>{tr.t('privacy')}</p>
       <p>
-        <Link href="/about/#attributions">{tr.t('attributions')}</Link> · City data © GeoNames (CC BY 4.0)
+        <Link href="/privacy/">{tr.t('privacyPolicy')}</Link> · <Link href="/terms/">{tr.t('terms')}</Link> ·{' '}
+        <Link href="/about/#contact">{tr.t('contact')}</Link> · <Link href="/about/#attributions">{tr.t('attributions')}</Link>
       </p>
+      <p>City data © GeoNames (CC BY 4.0)</p>
     </footer>
   );
 }
