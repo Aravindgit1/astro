@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "Astro Panchang",
-    "slug": "astro-panchang",
-    "scheme": "astropanchang",
+    "name": "Surya Panchang",
+    "slug": "surya-panchang",
+    "scheme": "suryapanchang",
     "version": "0.1.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "backgroundColor": "#fbf7f0",
     "android": {
-      "package": "app.astropanchang",
+      "package": "app.suryapanchang",
       "versionCode": 1,
       "permissions": [
         "ACCESS_COARSE_LOCATION"

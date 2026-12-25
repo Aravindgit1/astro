@@ -2,7 +2,7 @@ import type { Translation } from './en';
 
 export const hi: Translation = {
   ui: {
-    appName: 'एस्ट्रो पंचांग',
+    appName: 'सूर्य पंचांग',
     tagline: 'पंचांग, चौघड़िया और कुंडली — आपके डिवाइस पर गणना',
     navPanchang: 'पंचांग',
     navChoghadiya: 'चौघड़िया',

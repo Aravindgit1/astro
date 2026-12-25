@@ -3,7 +3,7 @@ const z = <T extends readonly string[]>(keys: T) => Object.fromEntries(keys.map(
 
 export const en = {
   ui: {
-    appName: 'Astro Panchang',
+    appName: 'Surya Panchang',
     tagline: 'Panchang, Choghadiya & Kundli — calculated on your device',
     navPanchang: 'Panchang',
     navChoghadiya: 'Choghadiya',

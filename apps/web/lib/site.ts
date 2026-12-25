@@ -2,9 +2,9 @@
  * Public address of the deployed site, used for canonical links, the sitemap and
  * social previews. Set NEXT_PUBLIC_SITE_URL at build time to override (e.g. a custom domain).
  */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://astro-panchang.pages.dev').replace(/\/$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://surya-panchang.pages.dev').replace(/\/$/, '');
 
-export const SITE_NAME = 'Astro Panchang';
+export const SITE_NAME = 'Surya Panchang';
 
 /** Pages listed in the sitemap, with their search titles and descriptions. */
 export const PAGES = {
@@ -29,7 +29,7 @@ export const PAGES = {
       'Free horoscope matching for marriage: Ashtakoot Guna Milan out of 36 with Varna, Vashya, Tara, Yoni, Graha Maitri, Gana, Bhakoot and Nadi, plus Nadi and Bhakoot dosha.',
   },
   '/about/': {
-    title: 'About — How Astro Panchang Calculates',
+    title: 'About — How Surya Panchang Calculates',
     description: 'How the Panchang, Choghadiya and Kundli are calculated (Lahiri ayanamsa, Drik method) and checked against reference panchangs.',
   },
 } as const;

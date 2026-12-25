@@ -2,7 +2,7 @@ import type { Translation } from './en';
 
 export const te: Translation = {
   ui: {
-    appName: 'ఆస్ట్రో పంచాంగం',
+    appName: 'సూర్య పంచాంగం',
     tagline: 'పంచాంగం, చౌఘడియ & జాతకం — మీ పరికరంలోనే లెక్కింపు',
     navPanchang: 'పంచాంగం',
     navChoghadiya: 'చౌఘడియ',
