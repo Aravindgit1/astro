@@ -12,7 +12,7 @@ export const APP = {
 
 // Kept in two parts and joined only when used, so the address never appears
 // whole in the page source (cuts down on spam harvesting).
-const EMAIL_USER = 'aravindtalari54';
+const EMAIL_USER = 'workscreative560';
 const EMAIL_DOMAIN = 'gmail.com';
 
 export function contactEmail(): string {
